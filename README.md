@@ -1,31 +1,39 @@
-# Olá, eu sou o Samuka! 👋
+<p align="right">
+  <img src="https://media1.tenor.com/m/on0vufI_5MYAAAAd/smoking-behind-the-supermarket-with-you.gif" alt="Yamada, de Smoking Behind the Supermarket with You" width="96" />
+</p>
 
-🎓 **Formação Acadêmica:** - Estudante do 2º ano do curso técnico em Desenvolvimento de Sistemas e Análise de Dados com ênfase em Desenvolvimento (DEV) no Instituto J&F.
+# Olá! Eu sou o Samuka 👋
 
-💻 **Tecnologias e Ferramentas:**
-  - Java
-  - JavaScript
-  - SQL
-  - MongoDB
-  - Python
-  - HTML, CSS
-  - Redis
-- **Ferramentas e Tecnologias:**
-  - Git & GitHub
-  - Docker
-  - Figma
-  - Kafka
+Desenvolvedor em formação, com foco em construir aplicações web bem estruturadas e resolver problemas reais com código. Atualmente curso o técnico em Desenvolvimento de Sistemas e Análise de Dados no Instituto J&F.
 
-🚀 **Projetos em Destaque:** 
-- [Athleta](https://github.com/Athleta-Interdisciplinar): Projeto feito em Servlet com Java para um Trabalho Interdisciplinar feito em grupo, apresentado em uma feira de tecnologia.
-- [LadoA](https://github.com/GabrielLoureiro09/LadoA.git): Projeto feito com Java, SpringBoot, React e SQL.
-- [IGesta](https://github.com/A-UTech): Projeto Interdisciplinar, usando API's em Java com Framework Spring Boot, bancos de dados Postgres, MongoDB e Redis.
+## Sobre mim
 
-🌱 **Atualmente Aprendendo:** 
-- Frameworks JavaScript modernos (React, Angular ou Vue.js)
-- Práticas de DevOps e integração contínua
-- Metodologias ágeis no desenvolvimento de software
+- Desenvolvimento de aplicações com **Java** e **JavaScript**.
+- Interesse em back-end, banco de dados, integração de APIs e boas práticas de entrega.
+- Em evolução contínua em frameworks modernos, DevOps e trabalho colaborativo.
 
+## Tecnologias
 
-![Estatísticas do GitHub de norgetz](https://github-readme-stats.vercel.app/api?username=norgetz&show_icons=true&theme=tokyonight&commits_year=2025)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=norgetz&layout=compact&theme=tokyonight)
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,mysql,mongodb,redis,git,docker,figma,kafka&perline=12" alt="Java, JavaScript, Python, HTML, CSS, MySQL, MongoDB, Redis, Git, Docker, Figma e Kafka" />
+</p>
+
+## Projetos em destaque
+
+- [Athleta](https://github.com/Athleta-Interdisciplinar) — aplicação em Java com Servlets desenvolvida em equipe para uma feira de tecnologia.
+- [LadoA](https://github.com/GabrielLoureiro09/LadoA) — projeto com Java, Spring Boot, React e SQL.
+- [iGesta](https://github.com/A-UTech/api-sql-igesta-2ano) — APIs em Java/Spring Boot e persistência com PostgreSQL, MongoDB e Redis.
+
+## Em desenvolvimento
+
+Estou aprofundando meus conhecimentos em front-end moderno, integração contínua e práticas de DevOps para entregar aplicações cada vez mais completas.
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=norgetz&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de norgetz" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=norgetz&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas por norgetz" />
+</p>
+
+<p align="center">
+  <sub>Um pouco de código, um pouco de café e uma referência à Yamada.</sub><br />
+  <img src="https://media1.tenor.com/m/zIMSqTN0n1AAAAAd/a-story-about-smoking-at-the-back-of-the-supermarket-smoking-behind-the-supermarket-with-you.gif" alt="Yamada" width="64" />
+</p>
