@@ -25,6 +25,3 @@ Desenvolvedor focado em construir aplicações web e mobile bem estruturadas e r
 - [LadoA](https://github.com/GabrielLoureiro09/LadoA) — projeto com Java, Spring Boot, React e SQL.
 - [iGesta](https://github.com/A-UTech/api-sql-igesta-2ano) — APIs em Java/Spring Boot e persistência com PostgreSQL, MongoDB e Redis.
 
-## Em desenvolvimento
-
-Estou aprofundando meus conhecimentos em desenvolvimento mobile, arquitetura distribuída, integração contínua e práticas de DevOps para entregar aplicações cada vez mais completas.
