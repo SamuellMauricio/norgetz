@@ -1,7 +1,3 @@
-<p align="right">
-  <img src="https://media1.tenor.com/m/on0vufI_5MYAAAAd/smoking-behind-the-supermarket-with-you.gif" alt="Yamada, de Smoking Behind the Supermarket with You" width="96" />
-</p>
-
 # Olá! Eu sou o Samuka 👋
 
 Desenvolvedor em formação, com foco em construir aplicações web bem estruturadas e resolver problemas reais com código. Atualmente curso o técnico em Desenvolvimento de Sistemas e Análise de Dados no Instituto J&F.
